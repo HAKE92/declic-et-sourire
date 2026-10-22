@@ -1,0 +1,307 @@
+[
+  {
+    "id": "ebook-01",
+    "titre": "De salarié à freelance",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 14,
+    "description": "Le guide pour franchir le cap : comprendre les étapes, anticiper les obstacles et préparer ta transition.",
+    "image": "/images/ebooks/ebook01.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4559636386/guide-reconversion-freelance-pdf-o-ebook",
+      "gumroad": "https://hakefire1.gumroad.com/l/ebook1",
+      "payhip": "https://payhip.com/b/9HfPm"
+    }
+  },
+  {
+    "id": "ebook-02",
+    "titre": "Travailler en remote depuis l'étranger",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 14,
+    "description": "Les bases à connaître avant de partir pour que la liberté reste sereine.",
+    "image": "/images/ebooks/ebook02.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4559623407/guide-digital-nomade-pdf-o-ebook",
+      "gumroad": "https://hakefire1.gumroad.com/l/ebook2",
+      "payhip": "https://payhip.com/b/9s1ct"
+    }
+  },
+  {
+    "id": "ebook-03",
+    "titre": "Rupture conventionnelle : le guide du salarié",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 14,
+    "description": "Aborder la discussion, comprendre la procédure et défendre tes intérêts.",
+    "image": "/images/ebooks/ebook03.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4559631729/guide-rupture-conventionnelle-pdf-2026-o",
+      "gumroad": "https://hakefire1.gumroad.com/l/ebook3",
+      "payhip": "https://payhip.com/b/iwMSD"
+    }
+  },
+  {
+    "id": "ebook-04",
+    "titre": "Rupture conventionnelle : le guide RH",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 24,
+    "description": "Le pendant côté employeur et ressources humaines, pour mener la procédure dans les règles.",
+    "image": "/images/ebooks/ebook04.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4560172689/guide-rh-rupture-conventionnelle-pdf",
+      "gumroad": "https://hakefire1.gumroad.com/l/ebook4",
+      "payhip": "https://payhip.com/b/WOkmS"
+    }
+  },
+  {
+    "id": "ebook-05",
+    "titre": "0 à 3 clients : le guide de prospection",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 13,
+    "description": "Trouver tes premiers clients, sans te forcer à être un vendeur né.",
+    "image": "/images/ebooks/ebook05.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4560186677/guide-prospection-freelance-pdf-o-ebook",
+      "gumroad": "https://hakefire1.gumroad.com/l/ebook5",
+      "payhip": "https://payhip.com/b/aKct1"
+    }
+  },
+  {
+    "id": "ebook-06",
+    "titre": "Oser ses tarifs : le guide anti-bradage",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 13,
+    "description": "Fixer des prix justes, les assumer et arrêter de te sous-estimer.",
+    "image": "/images/ebooks/ebook06.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4560225058/guide-tarifs-freelance-pdf-o-ebook-fixer",
+      "gumroad": "https://hakefire1.gumroad.com/l/ebook6",
+      "payhip": "https://payhip.com/b/1I9JK"
+    }
+  },
+  {
+    "id": "ebook-07",
+    "titre": "Déclarer ses impôts et gérer sa trésorerie",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 13,
+    "description": "Les bons réflexes pour garder tes comptes clairs.",
+    "image": "/images/ebooks/ebook07.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4560243194/guide-impots-tresorerie-freelance-pdf-o",
+      "gumroad": "https://hakefire1.gumroad.com/l/ebook7",
+      "payhip": "https://payhip.com/b/XFa9e"
+    }
+  },
+  {
+    "id": "ebook-08",
+    "titre": "Créer son premier business en ligne",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 14,
+    "description": "De l'idée au premier produit, la route simplifiée pour démarrer.",
+    "image": "/images/ebooks/ebook08.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4581113037/guide-business-en-ligne-creer-son",
+      "gumroad": "https://hakefire1.gumroad.com/l/business_en_ligne",
+      "payhip": "https://payhip.com/b/SPuml"
+    }
+  },
+  {
+    "id": "ebook-09",
+    "titre": "Se former sans diplôme : les bases",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 13,
+    "description": "Prouver ta valeur et progresser sans dépendre d'un titre.",
+    "image": "/images/ebooks/ebook09.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4581133572/guide-formation-sans-diplome-cpf-et-vae",
+      "gumroad": "https://hakefire1.gumroad.com/l/formation_sans_diplome",
+      "payhip": "https://payhip.com/b/vGck3"
+    }
+  },
+  {
+    "id": "ebook-10",
+    "titre": "Le syndrome de l'imposteur : reprendre confiance",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "ebook",
+    "prix": 13,
+    "description": "Comprendre ce blocage, le désamorcer et avancer avec plus d'assurance.",
+    "image": "/images/ebooks/ebook10.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4581124949/guide-syndrome-imposteur-reprendre",
+      "gumroad": "https://hakefire1.gumroad.com/l/guide_confiance_en_soi",
+      "payhip": "https://payhip.com/b/OfDv5"
+    }
+  },
+  {
+    "id": "pack-freelance-solide",
+    "titre": "Pack Freelance Solide",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "pack",
+    "prix": 22,
+    "description": "Poser des bases saines pour durer à ton compte.",
+    "image": "/images/packs/pack-freelance-solide.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4560228523/pack-freelance-pdf-o-2-ebooks",
+      "gumroad": "https://hakefire1.gumroad.com/l/pack_prospection_client",
+      "payhip": "https://payhip.com/b/wWBHt"
+    }
+  },
+  {
+    "id": "pack-salarie-en-transition",
+    "titre": "Pack Salarié en Transition",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "pack",
+    "prix": 22,
+    "description": "Préparer sereinement ton passage vers une nouvelle vie pro.",
+    "image": "/images/packs/pack-salarie-en-transition.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4560263310/pack-salarie-en-transition-pdf-o-2",
+      "gumroad": "https://hakefire1.gumroad.com/l/pack_reconversion",
+      "payhip": "https://payhip.com/b/gQl4L"
+    }
+  },
+  {
+    "id": "pack-avant-de-te-lancer",
+    "titre": "Pack Avant de te Lancer",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "pack",
+    "prix": 22,
+    "description": "Tout vérifier avant de franchir le pas.",
+    "image": "/images/packs/pack-avant-de-te-lancer.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4581146082/pack-avant-de-te-lancer-formation-et",
+      "gumroad": "https://hakefire1.gumroad.com/l/pack_avant_de_te_lancer",
+      "payhip": "https://payhip.com/b/42JKY"
+    }
+  },
+  {
+    "id": "pack-mental-du-freelance",
+    "titre": "Pack Mental du Freelance",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "pack",
+    "prix": 21,
+    "description": "Tenir la distance, gérer le doute et garder confiance.",
+    "image": "/images/packs/pack-mental-du-freelance.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4581140371/pack-mental-du-freelance-confiance-et",
+      "gumroad": "https://hakefire1.gumroad.com/l/pack_confiance",
+      "payhip": "https://payhip.com/b/REAqp"
+    }
+  },
+  {
+    "id": "kit-complet",
+    "titre": "Kit Complet LeDeclicPro",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "pack",
+    "prix": 99,
+    "description": "L'ensemble de la gamme LeDeclicPro réuni en un seul achat.",
+    "image": "/images/packs/kit-complet.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4560278492/kit-complet-freelance-pdf-o-7-ebooks",
+      "gumroad": "https://hakefire1.gumroad.com/l/kit_complet",
+      "payhip": "https://payhip.com/b/I5Kaq"
+    },
+    "vedette": true
+  },
+  {
+    "id": "tableau-de-bord",
+    "titre": "Tableau de bord Micro-entrepreneur",
+    "rubrique": "gamme-ledeclicpro",
+    "type": "outil",
+    "prix": 14.99,
+    "description": "Ton activité d'un seul coup d'œil : chiffre d'affaires, dépenses et progression.",
+    "image": "/images/gamme/tableau-de-bord.png",
+    "boutiques": {
+      "etsy": "https://www.etsy.com/fr/listing/4592354172/tableau-de-bord-micro-entrepreneur-excel",
+      "gumroad": "https://hakefire1.gumroad.com/l/tableau_bord_entrepreneur",
+      "payhip": "https://payhip.com/b/dTYnB"
+    }
+  },
+  {
+    "id": "pack-cartes-anniversaire",
+    "titre": "Pack de 4 cartes d'anniversaire humoristiques",
+    "rubrique": "cartes-humoristiques",
+    "type": "cartes",
+    "prix": 8.99,
+    "description": "Quatre cartes, quatre façons de souhaiter un joyeux anniversaire sans tomber dans le classique.",
+    "image": "/images/cartes/pack-anniversaires-carre.png",
+    "boutiques": {
+      "etsy": null,
+      "gumroad": "https://hakefire1.gumroad.com/l/cartes_anniversaire",
+      "payhip": "https://payhip.com/b/yr2nR"
+    }
+  },
+  {
+    "id": "pack-cartes-departs",
+    "titre": "Pack de 4 cartes Départs & nouveaux départs",
+    "rubrique": "cartes-humoristiques",
+    "type": "cartes",
+    "prix": 8.99,
+    "description": "Pour dire au revoir à un collègue ou souhaiter bonne chance pour un nouveau chapitre, avec le sourire.",
+    "image": "/images/cartes/pack-departs.png",
+    "boutiques": {
+      "etsy": null,
+      "gumroad": "https://hakefire1.gumroad.com/l/cartes_dpart",
+      "payhip": "https://payhip.com/b/ybPdw"
+    }
+  },
+  {
+    "id": "pack-cartes-merci-bravo",
+    "titre": "Pack de 4 cartes Merci & Bravo",
+    "rubrique": "cartes-humoristiques",
+    "type": "cartes",
+    "prix": 8.99,
+    "description": "Remercier, féliciter, encourager : quatre cartes avec une pointe d'humour.",
+    "image": "/images/cartes/pack-merci-bravo.png",
+    "boutiques": {
+      "etsy": null,
+      "gumroad": "https://hakefire1.gumroad.com/l/cartes_merci",
+      "payhip": "https://payhip.com/b/Wg1Cc"
+    }
+  },
+  {
+    "id": "pack-cartes-noel",
+    "titre": "Pack de 4 cartes de Noël",
+    "rubrique": "cartes-humoristiques",
+    "type": "cartes",
+    "prix": 8.99,
+    "description": "Des cartes festives et décalées pour tes vœux de fin d'année.",
+    "image": "/images/cartes/pack-noel.png",
+    "boutiques": {
+      "etsy": null,
+      "gumroad": "https://hakefire1.gumroad.com/l/noel",
+      "payhip": "https://payhip.com/b/trnyG"
+    }
+  },
+  {
+    "id": "pack-cartes-nouvel-an",
+    "titre": "Pack de 4 cartes Nouvel An",
+    "rubrique": "cartes-humoristiques",
+    "type": "cartes",
+    "prix": 8.99,
+    "description": "Pour entamer l'année avec bonne humeur, résolutions comprises.",
+    "image": "/images/cartes/pack-nouvel-an.png",
+    "boutiques": {
+      "etsy": null,
+      "gumroad": "https://hakefire1.gumroad.com/l/nouvel_an",
+      "payhip": "https://payhip.com/b/z82wY"
+    }
+  },
+  {
+    "id": "formation-independance-digitale",
+    "titre": "L'Indépendance Digitale",
+    "rubrique": "liens-affiliation",
+    "type": "affiliation",
+    "prix": null,
+    "description": "La formation que j'ai suivie moi-même quand je débutais. Si tu veux aller plus loin que mes guides et te lancer dans le digital pas à pas, c'est celle que je recommande.",
+    "image": "/images/affiliation/logo-independance-digitale.png",
+    "lienAffiliation": "https://stan.store/affiliates/d65bd019-62da-49c8-a0f6-9368c59303d3"
+  }
+]

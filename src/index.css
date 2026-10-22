@@ -1,0 +1,292 @@
+/* ================= Couleurs et polices (reprises de la maquette Figma) ================= */
+:root {
+  --creme: #f8f1e6;
+  --marine: #1f2b46;
+  --marine-clair: #2b3a61;
+  --corail: #c8553d;
+  --or: #dda542;
+  --turquoise: #2e9e94;
+  --turquoise-fonce: #1f7a8c;
+  --turquoise-pale: #e3f1f4;
+  --bordure: #e4d9c8;
+  --police-titre: 'Poppins', sans-serif;
+  --police-texte: 'DM Sans', sans-serif;
+  --police-logo: 'Fraunces', Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--marine);
+  font-family: var(--police-texte);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: var(--police-titre); line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 1.75rem; }
+p { margin: 0 0 12px; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; margin: 0; padding: 0; }
+
+/* Conteneur : centre le contenu (marges de 16px sur mobile, 1200px de contenu sur ordinateur) */
+.conteneur { width: 100%; max-width: 1248px; margin: 0 auto; padding: 0 16px; }
+
+/* ================= Boutons ================= */
+.bouton {
+  display: inline-block; padding: 13px 24px; border-radius: 999px; font-weight: 700;
+  text-decoration: none; border: 2px solid transparent; cursor: pointer; text-align: center;
+}
+.bouton--corail { background: var(--corail); color: #fff; }
+.bouton--contour { border-color: #fff; color: #fff; }
+.bouton--contour-marine { border-color: var(--marine); color: var(--marine); }
+.bouton--petit { background: var(--marine); color: #fff; padding: 8px 16px; font-size: 0.9rem; }
+
+/* ================= En-tête ================= */
+.header { background: #fff; border-bottom: 1px solid var(--bordure); position: sticky; top: 0; z-index: 20; }
+.header__interieur { display: flex; align-items: center; justify-content: space-between; height: 64px; position: relative; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--police-logo); font-weight: 700; font-size: 1.4rem; letter-spacing: -0.01em; text-decoration: none; }
+.logo__et { color: var(--corail); font-style: italic; }
+.logo__pastille { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--corail); color: #fff; }
+
+.burger {
+  display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--bordure);
+  border-radius: 12px; background: #fff; color: var(--marine); cursor: pointer;
+}
+.menu {
+  display: none; position: absolute; top: 64px; left: 0; right: 0; background: #fff;
+  padding: 8px 16px 16px; flex-direction: column; gap: 4px; border-bottom: 1px solid var(--bordure);
+}
+.menu--ouvert { display: flex; }
+/* Tous les liens du menu ont le même style de bouton que "Contact" */
+.menu a { text-decoration: none; font-weight: 700; padding: 11px 20px; background: var(--marine); color: #fff; border-radius: 999px; text-align: center; }
+.menu a.active { background: var(--corail); }
+
+/* ================= Hero ================= */
+.hero { position: relative; overflow: hidden; background: #212c4a; color: var(--creme); padding: 40px 0 48px; }
+.hero__decor { position: absolute; inset: 0; pointer-events: none; }
+.hero__rond { position: absolute; border-radius: 50%; }
+.hero__rond--gauche { width: 340px; height: 340px; left: -150px; top: -130px; background: rgba(200, 85, 61, 0.28); }
+.hero__rond--droite { width: 300px; height: 300px; right: -120px; bottom: -150px; background: #2b5c7c; opacity: 0.75; }
+.confetti { position: absolute; border-radius: 6px; opacity: 0.75; }
+
+.hero__interieur { position: relative; z-index: 1; display: grid; gap: 36px; }
+.hero__chip {
+  display: inline-block; background: rgba(221, 165, 66, 0.16); color: var(--or);
+  font-size: 0.82rem; font-weight: 600; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px;
+}
+.hero h1 { font-size: 2.3rem; line-height: 1.12; color: var(--creme); margin-bottom: 16px; }
+.hero__paragraphe { font-size: 1.05rem; opacity: 0.88; max-width: 560px; }
+.hero__boutons { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+
+/* Collage de photos (ebooks + cartes) */
+.collage { position: relative; padding: 16px 16px 48px; }
+.collage__fond { position: absolute; inset: 0; border-radius: 28px; background: #26345a; overflow: hidden; }
+.blob { position: absolute; border-radius: 50%; }
+.blob--teal { width: 150px; height: 150px; right: -40px; top: -50px; background: #2e9e94; }
+.blob--corail { width: 200px; height: 200px; left: -60px; bottom: -70px; background: var(--corail); }
+.blob--or { width: 150px; height: 150px; right: -30px; bottom: -40px; background: var(--or); }
+.collage__grille { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-items: center; }
+.collage__grille img { width: 100%; object-fit: cover; border-radius: 12px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); }
+.collage__haut { aspect-ratio: 4 / 3; }
+.collage__bas { aspect-ratio: 4 / 5; }
+.collage__haut:nth-child(1) { transform: rotate(-2deg); }
+.collage__haut:nth-child(2) { transform: rotate(1deg) translateY(-4px); }
+.collage__haut:nth-child(3) { transform: rotate(2deg); }
+.sticker {
+  position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); white-space: nowrap; margin: 0;
+  display: flex; align-items: center; gap: 8px; background: #fff; color: var(--marine);
+  font-weight: 700; padding: 10px 18px; border-radius: 999px; font-size: 0.95rem;
+}
+.sticker svg { color: var(--corail); }
+
+/* ================= Sections ================= */
+.section { padding: 48px 0; }
+.section--creme { background: var(--creme); }
+.section--blanc { background: #fff; }
+.section__intro { opacity: 0.75; margin-bottom: 8px; font-size: 1.02rem; }
+.grille { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 28px; }
+.centre { text-align: center; margin-top: 36px; }
+
+/* ================= Cartes rubriques (accueil) ================= */
+.carte-rub { background: #fff; border: 1px solid var(--bordure); border-radius: 24px; padding: 24px; display: flex; flex-direction: column; align-items: flex-start; }
+.carte-rub__vignette { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 18px; overflow: hidden; margin-bottom: 20px; border: 1px solid var(--bordure); }
+.carte-rub__vignette img { width: 100%; height: 100%; object-fit: cover; }
+.carte-rub h3 { font-size: 1.3rem; }
+.carte-rub p { opacity: 0.78; }
+.carte-rub__lien { margin-top: 6px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.carte-rub--marine .carte-rub__vignette { background: #e3f1f4; color: #1f7a8c; }
+.carte-rub--marine .carte-rub__lien { color: #1f7a8c; }
+.carte-rub--corail .carte-rub__vignette { background: #fbe6e0; color: var(--corail); }
+.carte-rub--corail .carte-rub__lien { color: var(--corail); }
+.carte-rub--turquoise .carte-rub__vignette { background: #e1f3ec; color: #2e8b64; }
+.carte-rub--turquoise .carte-rub__lien { color: #2e8b64; }
+
+/* ================= Produits phares (accueil) ================= */
+.grille--phares { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.phare { background: #fdf7f0; border: 1px solid var(--bordure); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+.phare__image { width: 100%; aspect-ratio: 260 / 191; object-fit: cover; }
+.phare__corps { padding: 14px; display: flex; flex-direction: column; flex: 1; }
+.phare__chip { align-self: flex-start; background: #fbefc9; color: #7a5a10; font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+.phare--cartes .phare__chip { background: #dff1e7; color: #2e7a5a; }
+.phare h3 { font-size: 0.95rem; line-height: 1.3; margin-bottom: 6px; }
+.phare__prix { font-family: var(--police-titre); font-weight: 600; color: var(--turquoise-fonce); margin-bottom: 14px; }
+.phare--cartes .phare__prix { color: var(--corail); }
+.phare__bouton { margin-top: auto; background: var(--turquoise-fonce); color: #fff; text-decoration: none; text-align: center; font-weight: 700; font-size: 0.85rem; padding: 11px 8px; border-radius: 999px; }
+.phare--cartes .phare__bouton { background: var(--corail); }
+
+/* ================= Note de transparence ================= */
+.transparence { background: var(--creme); padding: 28px 0; }
+.transparence__boite { display: flex; align-items: center; gap: 12px; background: #fcf0c8; border: 1px solid #f2e2a6; color: #5c4a14; border-radius: 16px; padding: 14px 18px; margin: 0; font-size: 0.92rem; }
+.transparence__boite svg { flex-shrink: 0; }
+
+/* ================= Pied de page ================= */
+.footer { background: var(--marine); color: var(--creme); padding: 48px 0 28px; }
+.footer__grille { display: grid; gap: 32px; grid-template-columns: 1fr; }
+.footer__marque { font-family: var(--police-logo); font-weight: 700; font-size: 1.6rem; margin-bottom: 8px; }
+.footer__marque .logo__et { color: var(--or); }
+.footer__texte { opacity: 0.8; max-width: 300px; }
+.footer__titre { color: var(--or); font-weight: 700; font-size: 0.9rem; margin-bottom: 10px; }
+.footer li { margin-bottom: 8px; }
+.footer a { text-decoration: none; opacity: 0.9; }
+.footer a:hover { text-decoration: underline; }
+.footer__copyright { border-top: 1px solid rgba(255, 255, 255, 0.15); margin: 36px 0 0; padding-top: 20px; font-size: 0.82rem; opacity: 0.6; }
+
+/* ================= Pages de rubrique (Gamme, Cartes, Affiliation) ================= */
+.bandeau { color: #fff; padding: 40px 0; }
+.bandeau--marine { background: linear-gradient(135deg, var(--marine), var(--marine-clair)); }
+.bandeau--corail { background: var(--corail); }
+.bandeau--turquoise { background: var(--turquoise-fonce); }
+.bandeau h1 { font-size: 2rem; }
+.bandeau__intro { max-width: 720px; opacity: 0.95; }
+.retour { display: inline-block; margin-bottom: 12px; text-decoration: none; font-weight: 700; opacity: 0.9; }
+
+.outils { display: flex; flex-direction: column; gap: 12px; padding-top: 24px; }
+.outils input, .outils select { font: inherit; padding: 10px 14px; border: 1px solid var(--bordure); border-radius: 12px; background: #fff; color: var(--marine); }
+.outils input { flex: 1; }
+.vide { text-align: center; padding: 32px 16px; }
+
+.grille--4 { grid-template-columns: 1fr; }
+.carte-produit { position: relative; background: var(--creme); border: 1px solid var(--bordure); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+.carte-produit--vedette { border: 2px solid var(--corail); }
+.carte-produit__image { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.carte-produit__image--vide { display: grid; place-items: center; background: #ede6da; color: #8a8374; }
+.carte-produit__corps { padding: 16px; display: flex; flex-direction: column; flex: 1; }
+.carte-produit h3 { font-size: 1rem; }
+.carte-produit__desc { font-size: 0.9rem; opacity: 0.8; }
+.carte-produit__bas { margin-top: auto; }
+.prix { font-family: var(--police-titre); font-weight: 700; font-size: 1.2rem; color: var(--corail); }
+.carte-produit__boutiques { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.badge-vedette { position: absolute; top: 12px; left: 12px; z-index: 1; background: var(--corail); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+
+/* ============ TABLETTE (à partir de 768px) ============ */
+@media (min-width: 768px) {
+  .conteneur { padding: 0 24px; }
+  h2 { font-size: 2.1rem; }
+  .section { padding: 64px 0; }
+  .header__interieur { height: 80px; }
+
+  .hero { padding: 64px 0; }
+  .hero h1 { font-size: 3rem; }
+  .hero__boutons { flex-direction: row; }
+  .grille--3 { grid-template-columns: repeat(3, 1fr); }
+  .grille--phares { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .grille--4 { grid-template-columns: repeat(2, 1fr); }
+  .footer__grille { grid-template-columns: repeat(2, 1fr); }
+  .bandeau { padding: 56px 0; }
+  .bandeau h1 { font-size: 2.6rem; }
+  .outils { flex-direction: row; }
+  .carte-produit--vedette { grid-column: 1 / -1; flex-direction: row; }
+  .carte-produit--vedette .carte-produit__image { width: 32%; aspect-ratio: 1 / 1; flex-shrink: 0; }
+  .carte-produit--vedette .carte-produit__corps { justify-content: center; padding: 24px 32px; }
+  .carte-produit--vedette .carte-produit__bas { margin-top: 8px; }
+  .carte-produit--vedette h3 { font-size: 1.4rem; }
+}
+
+/* ============ ORDINATEUR (à partir de 1024px) ============ */
+@media (min-width: 1024px) {
+  .burger { display: none; }
+  .menu { display: flex; position: static; flex-direction: row; align-items: center; gap: 10px; padding: 0; border: 0; background: none; }
+  .menu a { padding: 10px 20px; font-size: 0.92rem; }
+  .hero { padding: 72px 0 84px; }
+  .hero__interieur { grid-template-columns: 1fr 516px; gap: 64px; align-items: center; }
+  .hero h1 { font-size: 3.5rem; }
+  .hero__paragraphe { font-size: 1.2rem; }
+  .collage { padding: 24px 24px 56px; }
+  .collage__grille { gap: 14px; }
+  .grille--phares { grid-template-columns: repeat(4, 1fr); }
+  .phare__corps { padding: 18px; }
+  .phare h3 { font-size: 1.1rem; min-height: 2.6em; }
+  .phare__prix { font-size: 1.1rem; }
+  .phare__bouton { font-size: 0.95rem; }
+  .grille--4 { grid-template-columns: repeat(4, 1fr); }
+  .footer__grille { grid-template-columns: 1.6fr 1fr 1fr 0.8fr; }
+}
+
+/* ============ PAGE À PROPOS ============ */
+.apropos { display: grid; gap: 32px; grid-template-columns: 1fr; align-items: start; }
+.apropos__carte { background: #fff; border: 1px solid var(--bordure); border-radius: 24px; padding: 28px; text-align: center; }
+.apropos__photo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin: 0 auto 16px; border: 4px solid var(--creme); }
+.apropos__photo--lettre { display: grid; place-items: center; background: var(--corail); color: #fff; font-family: var(--police-logo); font-size: 3.6rem; font-weight: 700; }
+.apropos__carte h2 { margin-bottom: 4px; }
+.apropos__sous-titre { opacity: 0.75; margin: 0; }
+.apropos__accroche { font-family: var(--police-titre); font-weight: 600; font-size: 1.35rem; line-height: 1.35; }
+.apropos__texte p { font-size: 1.05rem; }
+.valeur { background: var(--creme); border: 1px solid var(--bordure); border-radius: 20px; padding: 24px; }
+.valeur h3 { color: var(--corail); }
+.valeur p { margin: 0; opacity: 0.8; }
+.boutique-lien { display: flex; flex-direction: column; gap: 2px; background: #fff; border: 1px solid var(--bordure); border-radius: 20px; padding: 20px 24px; text-decoration: none; }
+.boutique-lien strong { font-family: var(--police-titre); font-size: 1.2rem; }
+.boutique-lien span { opacity: 0.7; }
+.boutique-lien:hover { border-color: var(--corail); }
+@media (min-width: 768px) {
+  .apropos { grid-template-columns: 300px 1fr; gap: 48px; }
+  .apropos__accroche { font-size: 1.6rem; }
+}
+
+/* ============ LOGOS RÉSEAUX + PAGES LÉGALES ============ */
+.lien-reseau { display: inline-flex; align-items: center; gap: 8px; }
+.lien-reseau svg { flex-shrink: 0; }
+.boutique-lien strong svg { vertical-align: -3px; margin-right: 4px; color: var(--corail); }
+.texte-legal { max-width: 780px; }
+.texte-legal h2 { font-size: 1.3rem; margin: 32px 0 8px; }
+.texte-legal h2:first-child { margin-top: 0; }
+.texte-legal ul { padding-left: 20px; }
+.texte-legal a { color: var(--corail); }
+
+/* ============ CARTES D'AFFILIATION ============ */
+.grille--affiliation { display: grid; gap: 24px; grid-template-columns: 1fr; }
+.carte-produit--affilie { border: 2px solid var(--turquoise); background: #fff; }
+.carte-produit__image--affilie { display: grid; place-items: center; aspect-ratio: auto; height: 220px; overflow: hidden; background: #fff; border-bottom: 1px solid var(--bordure); color: var(--turquoise-fonce, #1F7A8C); }
+.carte-produit__image--affilie img { display: block; box-sizing: border-box; width: auto; max-width: 100%; height: 220px; object-fit: contain; padding: 14px; }
+.badge-affiliation { align-self: flex-start; background: #FFF3C4; color: #6b5200; border: 1px solid var(--or); border-radius: 999px; padding: 3px 12px; font-size: 0.78rem; font-weight: 700; margin-bottom: 10px; }
+.bientot { font-size: 0.9rem; opacity: 0.7; font-style: italic; }
+@media (min-width: 768px) {
+  .grille--affiliation { grid-template-columns: repeat(2, 1fr); }
+  .carte-produit--affilie h3 { font-size: 1.25rem; }
+}
+
+/* ============ LOGO DANS LE BANDEAU DES RUBRIQUES ============ */
+.bandeau__contenu { display: flex; flex-direction: column; gap: 24px; }
+.bandeau__logo { width: 120px; height: 120px; object-fit: cover; border-radius: 24px; border: 3px solid rgba(255, 255, 255, 0.85); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); background: #fff; }
+@media (min-width: 768px) {
+  .bandeau__contenu { flex-direction: row; align-items: center; justify-content: space-between; gap: 48px; }
+  .bandeau__logo { width: 190px; height: 190px; border-radius: 32px; flex-shrink: 0; }
+}
+@media (min-width: 1024px) {
+  .bandeau__logo { width: 220px; height: 220px; }
+}
+
+/* "dès" devant les prix (le prix peut varier selon la boutique) */
+.prix__des { font-family: var(--police-texte, inherit); font-weight: 500; font-size: 0.75em; color: var(--marine); opacity: 0.7; margin-right: 2px; }
+
+/* ============ CONSIGNE E-MAIL (AFFILIATION) ============ */
+.consigne-affiliation { background: #FFF8DC; border: 1px solid var(--or); border-radius: 12px; padding: 12px 14px; margin-top: 12px; font-size: 0.9rem; }
+.consigne-affiliation p { margin: 0 0 8px; }
+.consigne-affiliation p:last-child { margin: 0; }
+.consigne-affiliation__email { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.consigne-affiliation__email span { font-weight: 700; word-break: break-all; }
+.consigne-affiliation__email button { border: 0; cursor: pointer; }
