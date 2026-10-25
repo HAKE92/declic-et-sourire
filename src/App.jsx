@@ -10,6 +10,7 @@ import Contact from './pages/Contact'
 import PageIntrouvable from './pages/PageIntrouvable'
 import MentionsLegales from './pages/MentionsLegales'
 import Confidentialite from './pages/Confidentialite'
+import FicheProduit from './pages/FicheProduit'
 import { rubriques } from './data/rubriques'
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
           {rubriques.map((r) => (
             <Route key={r.id} path={r.chemin} element={<RubriquePage key={r.id} rubrique={r} />} />
           ))}
+          <Route path="/gamme-ledeclicpro/:id" element={<FicheProduit />} />
           <Route path="/a-propos" element={<APropos />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/mentions-legales" element={<MentionsLegales />} />

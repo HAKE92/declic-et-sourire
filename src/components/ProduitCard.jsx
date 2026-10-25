@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { contact } from '../data/contact'
 import { formatPrix } from '../utils/formatPrix'
 import { boutiques } from '../data/boutiques'
+import { Link } from 'react-router-dom'
 import { Lien } from './Icones'
 
 export default function ProduitCard({ produit }) {
@@ -14,11 +15,21 @@ export default function ProduitCard({ produit }) {
     .filter(([, lien]) => lien !== null)
     .map(([cle, lien]) => ({ cle, nom: boutiques[cle].nom, url: lien || boutiques[cle].url }))
 
+  // Produits de la gamme LeDeclicPro : un clic mène à leur fiche (page intermédiaire) avant les boutiques
+  const versFiche = produit.rubrique === 'gamme-ledeclicpro'
+  const urlFiche = `/gamme-ledeclicpro/${produit.id}`
+
   return (
     <article className={`carte-produit${produit.vedette ? ' carte-produit--vedette' : ''}`}>
       {produit.vedette && <span className="badge-vedette">Le plus avantageux</span>}
       {produit.image ? (
-        <img src={produit.image} alt={produit.titre} className="carte-produit__image" loading="lazy" />
+        versFiche ? (
+          <Link to={urlFiche} aria-label={`Voir ${produit.titre}`}>
+            <img src={produit.image} alt={produit.titre} className="carte-produit__image" loading="lazy" />
+          </Link>
+        ) : (
+          <img src={produit.image} alt={produit.titre} className="carte-produit__image" loading="lazy" />
+        )
       ) : (
         <div className="carte-produit__image carte-produit__image--vide">Visuel à venir</div>
       )}
@@ -29,11 +40,15 @@ export default function ProduitCard({ produit }) {
           <span className="prix"><small className="prix__des">dès</small> {formatPrix(produit.prix)}</span>
         </div>
         <div className="carte-produit__boutiques">
-          {liens.map((l) => (
-            <a key={l.cle} href={l.url} target="_blank" rel="noopener noreferrer" className="bouton bouton--petit">
-              {l.nom}
-            </a>
-          ))}
+          {versFiche ? (
+            <Link to={urlFiche} className="bouton bouton--petit">Voir le produit</Link>
+          ) : (
+            liens.map((l) => (
+              <a key={l.cle} href={l.url} target="_blank" rel="noopener noreferrer" className="bouton bouton--petit">
+                {l.nom}
+              </a>
+            ))
+          )}
         </div>
       </div>
     </article>

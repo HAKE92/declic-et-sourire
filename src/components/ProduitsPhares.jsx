@@ -27,16 +27,22 @@ export default function ProduitsPhares() {
             const nomBoutique = boutiques[boutique].nom
             // lien direct du produit s'il est rempli, sinon page de la boutique
             const url = produit.boutiques[boutique] || boutiques[boutique].url
+            // les produits de la gamme LeDeclicPro passent d'abord par leur fiche
+            const versFiche = produit.rubrique === 'gamme-ledeclicpro'
             return (
               <article key={id} className={`phare${cartes ? ' phare--cartes' : ''}`}>
                 <img src={image} alt={titre || produit.titre} className="phare__image" loading="lazy" />
                 <div className="phare__corps">
-                  <span className="phare__chip">{nomBoutique}</span>
+                  {!versFiche && <span className="phare__chip">{nomBoutique}</span>}
                   <h3>{titre || produit.titre}</h3>
                   <p className="phare__prix"><small className="prix__des">dès</small> {formatPrix(produit.prix)}</p>
-                  <a href={url} target="_blank" rel="noopener noreferrer" className="phare__bouton">
-                    Voir sur {nomBoutique}
-                  </a>
+                  {versFiche ? (
+                    <Link to={`/gamme-ledeclicpro/${produit.id}`} className="phare__bouton">Voir le produit</Link>
+                  ) : (
+                    <a href={url} target="_blank" rel="noopener noreferrer" className="phare__bouton">
+                      Voir sur {nomBoutique}
+                    </a>
+                  )}
                 </div>
               </article>
             )

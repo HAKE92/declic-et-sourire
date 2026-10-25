@@ -290,3 +290,66 @@ ul { list-style: none; margin: 0; padding: 0; }
 .consigne-affiliation__email { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .consigne-affiliation__email span { font-weight: 700; word-break: break-all; }
 .consigne-affiliation__email button { border: 0; cursor: pointer; }
+
+/* ================= Fiche produit (page intermédiaire) ================= */
+.bouton--marine { background: var(--marine); color: #fff; }
+.bouton--blanc { background: #fff; color: var(--marine); }
+.carte-produit--lien { text-decoration: none; color: inherit; }
+.carte-produit--lien:hover { border-color: var(--corail); }
+
+.fil-ariane { padding-top: 20px; padding-bottom: 4px; font-size: 0.9rem; opacity: 0.85; }
+.fil-ariane a { text-decoration: none; }
+.fil-ariane a:hover { text-decoration: underline; }
+.fil-ariane span { margin: 0 4px; }
+
+.fiche { display: grid; gap: 28px; grid-template-columns: 1fr; padding-top: 16px; padding-bottom: 32px; }
+.fiche__photo { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 24px; border: 1px solid var(--bordure); background: #ede6da; }
+.fiche__miniatures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
+.fiche__miniatures button { padding: 0; border: 2px solid transparent; border-radius: 14px; overflow: hidden; background: none; cursor: pointer; }
+.fiche__miniatures button.actif { border-color: var(--corail); }
+.fiche__miniatures img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: top; background: #ede6da; }
+.fiche__badge { display: inline-block; background: var(--turquoise-pale); color: var(--turquoise-fonce); font-family: var(--police-titre); font-weight: 600; font-size: 0.85rem; padding: 6px 14px; border-radius: 999px; margin-bottom: 14px; }
+.fiche h1 { font-family: var(--police-logo); font-size: 2rem; line-height: 1.15; }
+.fiche__accroche { font-size: 1.1rem; opacity: 0.8; }
+.fiche__prix { font-family: var(--police-titre); font-weight: 700; font-size: 2rem; color: var(--corail); margin: 8px 0 16px; }
+.fiche__prix small { font-family: var(--police-texte); font-weight: 400; font-size: 1rem; color: var(--marine); opacity: 0.7; }
+.fiche__inclus { border-top: 1px solid var(--bordure); padding-top: 16px; display: grid; gap: 10px; margin-bottom: 20px; }
+.fiche__inclus li { position: relative; padding-left: 36px; }
+.fiche__inclus li::before { content: '✓'; position: absolute; left: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--turquoise); color: #fff; font-weight: 700; font-size: 0.8rem; display: grid; place-items: center; }
+.fiche__label { font-family: var(--police-titre); font-weight: 600; margin-bottom: 10px; }
+.fiche__boutiques { display: flex; flex-wrap: wrap; gap: 12px; }
+.fiche__note { font-size: 0.85rem; opacity: 0.7; margin-top: 14px; }
+
+.fiche-etiquette { display: block; font-family: var(--police-titre); font-weight: 600; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--corail); margin-bottom: 8px; }
+.fiche-etiquette--or { color: var(--or); }
+.fiche-description { display: grid; gap: 12px; grid-template-columns: 1fr; padding-top: 16px; padding-bottom: 40px; }
+.fiche-description h2, .fiche-apports h2, .fiche-autres h2 { font-family: var(--police-logo); }
+.fiche-description p { font-size: 1.05rem; }
+
+.fiche-apports { background: var(--marine); color: #fff; padding: 48px 0; }
+.fiche-apports h2 { font-size: 1.7rem; }
+.fiche-apports__cartes { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 24px; }
+.apport { background: var(--creme); color: var(--marine); border-radius: 22px; padding: 24px; }
+.apport h3 { font-size: 1.1rem; }
+.apport p { opacity: 0.8; margin: 0; }
+.apport__num { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--or); font-family: var(--police-titre); font-weight: 700; margin-bottom: 14px; }
+.fiche-apports__mention { font-size: 0.85rem; opacity: 0.75; margin-top: 22px; max-width: 760px; }
+
+.fiche-cta { padding-top: 40px; padding-bottom: 8px; }
+.fiche-cta__bandeau { background: var(--corail); color: #fff; border-radius: 26px; padding: 28px 24px; display: grid; gap: 18px; }
+.fiche-cta__bandeau h2 { font-family: var(--police-logo); font-size: 1.7rem; margin-bottom: 4px; }
+.fiche-cta__bandeau p { margin: 0; }
+
+.fiche-autres { padding-top: 40px; padding-bottom: 56px; }
+
+@media (min-width: 768px) {
+  .fiche h1 { font-size: 2.6rem; }
+  .fiche-apports h2 { font-size: 2.1rem; }
+  .fiche-apports__cartes { grid-template-columns: repeat(3, 1fr); }
+  .fiche-cta__bandeau { grid-template-columns: 1fr auto; align-items: center; padding: 40px 48px; }
+}
+@media (min-width: 1024px) {
+  .fiche { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+  .fiche-description { grid-template-columns: 340px 1fr; gap: 56px; }
+  .fiche-apports { padding: 72px 0; }
+}
