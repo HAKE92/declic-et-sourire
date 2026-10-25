@@ -304,10 +304,10 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 .fiche { display: grid; gap: 28px; grid-template-columns: 1fr; padding-top: 16px; padding-bottom: 32px; }
 .fiche__photo { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 24px; border: 1px solid var(--bordure); background: #ede6da; }
-.fiche__miniatures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
+.fiche__miniatures { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 12px; }
 .fiche__miniatures button { padding: 0; border: 2px solid transparent; border-radius: 14px; overflow: hidden; background: none; cursor: pointer; }
 .fiche__miniatures button.actif { border-color: var(--corail); }
-.fiche__miniatures img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: top; background: #ede6da; }
+.fiche__miniatures img { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #ede6da; }
 .fiche__badge { display: inline-block; background: var(--turquoise-pale); color: var(--turquoise-fonce); font-family: var(--police-titre); font-weight: 600; font-size: 0.85rem; padding: 6px 14px; border-radius: 999px; margin-bottom: 14px; }
 .fiche h1 { font-family: var(--police-logo); font-size: 2rem; line-height: 1.15; }
 .fiche__accroche { font-size: 1.1rem; opacity: 0.8; }
