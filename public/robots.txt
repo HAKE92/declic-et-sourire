@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://declic-et-sourire.netlify.app/sitemap.xml
