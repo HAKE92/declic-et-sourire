@@ -25,6 +25,7 @@ export default function Header() {
           {rubriques.map((r) => (
             <NavLink key={r.id} to={r.chemin} onClick={fermer}>{r.titre}</NavLink>
           ))}
+          <NavLink to="/conseils" onClick={fermer}>Conseils</NavLink>
           <NavLink to="/a-propos" onClick={fermer}>À propos</NavLink>
           <Link to="/contact" className="menu__contact" onClick={fermer}>Contact</Link>
         </nav>

@@ -31,6 +31,7 @@ export default function Footer() {
           <div>
             <p className="footer__titre">Infos</p>
             <ul>
+              <li><Link to="/conseils">Conseils</Link></li>
               <li><Link to="/a-propos">À propos</Link></li>
               <li><Link to="/contact">Contact</Link></li>
               <li><Link to="/mentions-legales">Mentions légales</Link></li>

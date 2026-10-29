@@ -11,6 +11,8 @@ import PageIntrouvable from './pages/PageIntrouvable'
 import MentionsLegales from './pages/MentionsLegales'
 import Confidentialite from './pages/Confidentialite'
 import FicheProduit from './pages/FicheProduit'
+import Conseils from './pages/Conseils'
+import Article from './pages/Article'
 import { rubriques } from './data/rubriques'
 
 export default function App() {
@@ -26,6 +28,8 @@ export default function App() {
             <Route key={r.id} path={r.chemin} element={<RubriquePage key={r.id} rubrique={r} />} />
           ))}
           <Route path="/gamme-ledeclicpro/:id" element={<FicheProduit />} />
+          <Route path="/conseils" element={<Conseils />} />
+          <Route path="/conseils/:slug" element={<Article />} />
           <Route path="/a-propos" element={<APropos />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/mentions-legales" element={<MentionsLegales />} />
