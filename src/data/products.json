@@ -295,6 +295,36 @@
     }
   },
   {
+    "id": "formation-claude-agent-ia",
+    "titre": "Claude : Agent IA et Studio",
+    "rubrique": "liens-affiliation",
+    "type": "affiliation",
+    "prix": null,
+    "description": "Une formation Growth Master pour créer ton propre agent IA avec ta fiche et ta charte. Je la suis moi-même : mon agent relit ma fiche avant chaque réponse. Prix : 97 €. Aucun résultat n'est promis.",
+    "image": "/images/affiliation/formation-claude-agent-ia.png",
+    "lienAffiliation": "https://agent-ia-studio.lovable.app/f/hake"
+  },
+  {
+    "id": "formation-ia-advanced",
+    "titre": "IA Advanced",
+    "rubrique": "liens-affiliation",
+    "type": "affiliation",
+    "prix": null,
+    "description": "Une formation Growth Master de 17 modules pour créer tes contenus avec l'IA : avatar, vidéo, voix, formats courts. Prix : 97 €. Aucun résultat n'est promis.",
+    "image": "/images/affiliation/formation-ia-advanced.png",
+    "lienAffiliation": "https://clubapp.dev/ia/hake"
+  },
+  {
+    "id": "formation-tiktok-cash",
+    "titre": "TikTok Cash",
+    "rubrique": "liens-affiliation",
+    "type": "affiliation",
+    "prix": null,
+    "description": "Une formation Growth Master pour comprendre TikTok Shop et le Creator Rewards Program, du point de départ à l'analyse de tes chiffres. Prix : 97 €. Aucun résultat n'est promis.",
+    "image": "/images/affiliation/formation-tiktok-cash.png",
+    "lienAffiliation": "https://clubapp.dev/tiktok/hake"
+  },
+  {
     "id": "formation-independance-digitale",
     "titre": "L'Indépendance Digitale",
     "rubrique": "liens-affiliation",
@@ -302,6 +332,7 @@
     "prix": null,
     "description": "La formation que j'ai suivie moi-même quand je débutais. Si tu veux aller plus loin que mes guides et te lancer dans le digital pas à pas, c'est celle que je recommande.",
     "image": "/images/affiliation/logo-independance-digitale.png",
-    "lienAffiliation": "https://stan.store/affiliates/d65bd019-62da-49c8-a0f6-9368c59303d3"
+    "lienAffiliation": "https://stan.store/affiliates/d65bd019-62da-49c8-a0f6-9368c59303d3",
+    "consigneEmail": true
   }
 ]

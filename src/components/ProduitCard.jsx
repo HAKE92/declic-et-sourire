@@ -75,7 +75,7 @@ function CarteAffiliation({ produit }) {
         <span className="badge-affiliation">Lien d'affiliation</span>
         <h3>{produit.titre}</h3>
         <p className="carte-produit__desc">{produit.description}</p>
-        {produit.lienAffiliation && (
+        {produit.consigneEmail && (
           <div className="consigne-affiliation">
             <p>
               <strong>Important :</strong> au moment de ton achat sur Stan, ajoute mon adresse e-mail
