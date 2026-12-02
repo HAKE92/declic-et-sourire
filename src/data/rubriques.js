@@ -18,19 +18,6 @@ export const rubriques = [
     ],
   },
   {
-    id: 'cartes-humoristiques',
-    chemin: '/cartes-humoristiques',
-    titre: 'Cartes Humoristiques',
-    couleur: 'corail',
-    resume: 'Des cartes d\'anniversaire digitales qui font rire les 20 à 60 ans.',
-    icone: 'smiley',
-    vignette: '/images/cartes/pack-anniversaires-carre.png',
-    intro:
-      "Une carte banale se range dans un tiroir. Une carte drôle, on la garde. Anniversaire, départ de collègue, remerciement, fêtes de fin d'année : des packs de 4 cartes à 8,99 €, à télécharger et à imprimer.",
-    bouton: 'Voir les cartes',
-    sections: [{ type: 'cartes', titre: 'Les packs de cartes', intro: 'Quatre cartes par pack, un seul prix.' }],
-  },
-  {
     id: 'liens-affiliation',
     chemin: '/liens-affiliation',
     titre: "Liens d'affiliation",
@@ -43,5 +30,18 @@ export const rubriques = [
       "Avec mes guides, je vais à l'essentiel. Mais parfois, tu as besoin d'aller plus loin. Voici une sélection de formations que je recommande. Tu ne paies pas plus cher en passant par mes liens, et tu soutiens mon travail de créateur indépendant.",
     bouton: 'Voir la sélection',
     sections: [{ type: 'affiliation', titre: 'La sélection', intro: 'Chaque formation porte le badge « Lien d\'affiliation ».' }],
+  },
+  {
+    id: 'cartes-humoristiques',
+    chemin: '/cartes-humoristiques',
+    titre: 'Cartes Humoristiques',
+    couleur: 'corail',
+    resume: 'Des cartes d\'anniversaire digitales qui font rire les 20 à 60 ans.',
+    icone: 'smiley',
+    vignette: '/images/cartes/pack-anniversaires-carre.png',
+    intro:
+      "Une carte banale se range dans un tiroir. Une carte drôle, on la garde. Anniversaire, départ de collègue, remerciement, fêtes de fin d'année : des packs de 4 cartes à 8,99 €, à télécharger et à imprimer.",
+    bouton: 'Voir les cartes',
+    sections: [{ type: 'cartes', titre: 'Les packs de cartes', intro: 'Quatre cartes par pack, un seul prix.' }],
   },
 ]
